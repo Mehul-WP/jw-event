@@ -1,0 +1,47 @@
+/* Editor Preview Styles for JW Events Block */
+
+.wp-block-jw-events-event-list {
+	padding: 20px;
+	background: #f9fafb;
+	border: 2px dashed #d1d5db;
+	border-radius: 8px;
+}
+
+.jw-events-editor-preview {
+	background: white;
+	padding: 16px;
+	border-radius: 6px;
+	border-left: 4px solid #2563eb;
+}
+
+.jw-events-editor-preview p {
+	margin: 8px 0;
+	font-size: 14px;
+}
+
+.jw-events-editor-preview strong {
+	color: #1f2937;
+}
+
+.jw-events-editor-info {
+	color: #6b7280;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.jw-events-editor-info code {
+	background: #f3f4f6;
+	padding: 2px 6px;
+	border-radius: 3px;
+	font-family: monospace;
+	color: #374151;
+}
+
+.jw-events-editor-notice {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #e5e7eb;
+	color: #059669;
+	font-style: italic;
+}

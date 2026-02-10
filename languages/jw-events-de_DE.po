@@ -1,0 +1,125 @@
+# Translations for JW Events Manager - German
+# Copyright (C) 2026 JW Events
+# This file is distributed under the same license as the JW Events package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: JW Events Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"POT-Creation-Date: 2026-02-10 12:00:00+00:00\n"
+"PO-Revision-Date: 2026-02-10 12:00:00+00:00\n"
+"Last-Translator: German Translator\n"
+"Language-Team: German (Germany)\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Events"
+msgstr "Ereignisse"
+
+msgid "Event Type"
+msgstr "Ereignistyp"
+
+msgid "Event Types"
+msgstr "Ereignistypen"
+
+msgid "Event Details"
+msgstr "Veranstaltungsdetails"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Location"
+msgstr "Standort"
+
+msgid "Time"
+msgstr "Zeit"
+
+msgid "No events found."
+msgstr "Keine Ereignisse gefunden."
+
+msgid "Search events..."
+msgstr "Ereignisse durchsuchen..."
+
+msgid "Select a type"
+msgstr "Wählen Sie einen Typ"
+
+msgid "Select a location"
+msgstr "Wählen Sie einen Standort"
+
+msgid "Date Range"
+msgstr "Datumsbereich"
+
+msgid "From"
+msgstr "Von"
+
+msgid "To"
+msgstr "Bis"
+
+msgid "Search"
+msgstr "Suche"
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Insufficient permissions"
+msgstr "Unzureichende Berechtigungen"
+
+msgid "You do not have permission to create events"
+msgstr "Sie haben keine Berechtigung zum Erstellen von Ereignissen"
+
+msgid "Event Date:"
+msgstr "Ereignisdatum:"
+
+msgid "Event Time:"
+msgstr "Ereigniszeit:"
+
+msgid "Location:"
+msgstr "Standort:"
+
+msgid "Event Types:"
+msgstr "Ereignistypen:"
+
+msgid "RSVP for this event"
+msgstr "RSVP für dieses Ereignis"
+
+msgid "JW Events CLI"
+msgstr "JW Ereignisse CLI"
+
+msgid "Event created successfully"
+msgstr "Ereignis erfolgreich erstellt"
+
+msgid "Failed to create event"
+msgstr "Fehler beim Erstellen des Ereignisses"
+
+msgid "Event deleted successfully"
+msgstr "Ereignis erfolgreich gelöscht"
+
+msgid "Event not found"
+msgstr "Ereignis nicht gefunden"
+
+msgid "RSVP Status"
+msgstr "RSVP-Status"
+
+msgid "RSVP"
+msgstr "RSVP"
+
+msgid "Cancel RSVP"
+msgstr "RSVP stornieren"
+
+msgid "View Events"
+msgstr "Ereignisse anzeigen"
+
+msgid "Add New Event"
+msgstr "Neues Ereignis hinzufügen"
+
+msgid "Edit Event"
+msgstr "Ereignis bearbeiten"
+
+msgid "New Event"
+msgstr "Neues Ereignis"
+
+msgid "All Events"
+msgstr "Alle Ereignisse"

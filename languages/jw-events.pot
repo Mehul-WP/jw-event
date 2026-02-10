@@ -1,0 +1,164 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: JW Events Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"POT-Creation-Date: 2026-02-10 12:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-cpt.php:14
+msgid "Events"
+msgstr ""
+
+#: includes/class-taxonomy.php:14
+msgid "Event Type"
+msgstr ""
+
+#: includes/class-taxonomy.php:15
+msgid "Event Types"
+msgstr ""
+
+#: includes/class-meta-boxes.php:11
+msgid "Event Details"
+msgstr ""
+
+#: includes/class-meta-boxes.php:24
+msgid "Date"
+msgstr ""
+
+#: includes/class-meta-boxes.php:28
+msgid "Location"
+msgstr ""
+
+#: includes/class-meta-boxes.php:32
+msgid "Time"
+msgstr ""
+
+#: includes/class-shortcodes.php:35
+msgid "No events found."
+msgstr ""
+
+#: includes/class-search-filter.php:58
+msgid "Search events..."
+msgstr ""
+
+#: includes/class-search-filter.php:67
+msgid "Event Type"
+msgstr ""
+
+#: includes/class-search-filter.php:72
+msgid "Select a type"
+msgstr ""
+
+#: includes/class-search-filter.php:82
+msgid "Location"
+msgstr ""
+
+#: includes/class-search-filter.php:88
+msgid "Select a location"
+msgstr ""
+
+#: includes/class-search-filter.php:97
+msgid "Date Range"
+msgstr ""
+
+#: includes/class-search-filter.php:99
+msgid "From"
+msgstr ""
+
+#: includes/class-search-filter.php:105
+msgid "To"
+msgstr ""
+
+#: includes/class-search-filter.php:113
+msgid "Search"
+msgstr ""
+
+#: includes/class-search-filter.php:115
+msgid "Reset"
+msgstr ""
+
+#: includes/class-rest.php:88
+msgid "Insufficient permissions"
+msgstr ""
+
+#: includes/class-rest.php:282
+msgid "You do not have permission to create events"
+msgstr ""
+
+#: templates/single-event.php:30
+msgid "Event Date:"
+msgstr ""
+
+#: templates/single-event.php:34
+msgid "Event Time:"
+msgstr ""
+
+#: templates/single-event.php:38
+msgid "Location:"
+msgstr ""
+
+#: templates/single-event.php:45
+msgid "Event Types:"
+msgstr ""
+
+#: templates/single-event.php:58
+msgid "RSVP for this event"
+msgstr ""
+
+#: wp-cli/class-jw-events-cli.php:15
+msgid "JW Events CLI"
+msgstr ""
+
+#: wp-cli/class-jw-events-cli.php:30
+msgid "Event created successfully"
+msgstr ""
+
+#: wp-cli/class-jw-events-cli.php:39
+msgid "Failed to create event"
+msgstr ""
+
+#: wp-cli/class-jw-events-cli.php:49
+msgid "Event deleted successfully"
+msgstr ""
+
+#: wp-cli/class-jw-events-cli.php:56
+msgid "Event not found"
+msgstr ""
+
+#: includes/class-rsvp.php:45
+msgid "RSVP Status"
+msgstr ""
+
+#: includes/class-rsvp.php:102
+msgid "RSVP"
+msgstr ""
+
+#: includes/class-rsvp.php:103
+msgid "Cancel RSVP"
+msgstr ""
+
+msgid "View Events"
+msgstr ""
+
+msgid "Add New Event"
+msgstr ""
+
+msgid "Edit Event"
+msgstr ""
+
+msgid "New Event"
+msgstr ""
+
+msgid "All Events"
+msgstr ""

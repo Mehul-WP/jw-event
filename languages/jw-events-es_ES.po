@@ -1,0 +1,125 @@
+# Translations for JW Events Manager.
+# Copyright (C) 2026 JW Events
+# This file is distributed under the same license as the JW Events package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: JW Events Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"POT-Creation-Date: 2026-02-10 12:00:00+00:00\n"
+"PO-Revision-Date: 2026-02-10 12:00:00+00:00\n"
+"Last-Translator: Spanish Translator\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Events"
+msgstr "Eventos"
+
+msgid "Event Type"
+msgstr "Tipo de Evento"
+
+msgid "Event Types"
+msgstr "Tipos de Eventos"
+
+msgid "Event Details"
+msgstr "Detalles del Evento"
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Location"
+msgstr "Ubicación"
+
+msgid "Time"
+msgstr "Hora"
+
+msgid "No events found."
+msgstr "No se encontraron eventos."
+
+msgid "Search events..."
+msgstr "Buscar eventos..."
+
+msgid "Select a type"
+msgstr "Seleccione un tipo"
+
+msgid "Select a location"
+msgstr "Seleccione una ubicación"
+
+msgid "Date Range"
+msgstr "Rango de Fechas"
+
+msgid "From"
+msgstr "Desde"
+
+msgid "To"
+msgstr "Hasta"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Reset"
+msgstr "Restablecer"
+
+msgid "Insufficient permissions"
+msgstr "Permisos insuficientes"
+
+msgid "You do not have permission to create events"
+msgstr "No tiene permiso para crear eventos"
+
+msgid "Event Date:"
+msgstr "Fecha del Evento:"
+
+msgid "Event Time:"
+msgstr "Hora del Evento:"
+
+msgid "Location:"
+msgstr "Ubicación:"
+
+msgid "Event Types:"
+msgstr "Tipos de Eventos:"
+
+msgid "RSVP for this event"
+msgstr "RSVP para este evento"
+
+msgid "JW Events CLI"
+msgstr "CLI de Eventos JW"
+
+msgid "Event created successfully"
+msgstr "Evento creado exitosamente"
+
+msgid "Failed to create event"
+msgstr "Error al crear el evento"
+
+msgid "Event deleted successfully"
+msgstr "Evento eliminado exitosamente"
+
+msgid "Event not found"
+msgstr "Evento no encontrado"
+
+msgid "RSVP Status"
+msgstr "Estado de RSVP"
+
+msgid "RSVP"
+msgstr "RSVP"
+
+msgid "Cancel RSVP"
+msgstr "Cancelar RSVP"
+
+msgid "View Events"
+msgstr "Ver Eventos"
+
+msgid "Add New Event"
+msgstr "Agregar Nuevo Evento"
+
+msgid "Edit Event"
+msgstr "Editar Evento"
+
+msgid "New Event"
+msgstr "Nuevo Evento"
+
+msgid "All Events"
+msgstr "Todos los Eventos"

@@ -1,0 +1,24 @@
+{
+	"apiVersion": 2,
+	"name": "jw-events/event-list",
+	"title": "Event List (JW Events)",
+	"category": "widgets",
+	"icon": "calendar",
+	"description": "Display a list of events with customizable limit and filtering",
+	"keywords": ["events", "listing", "calendar"],
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"limit": {
+			"type": "number",
+			"default": 6
+		},
+		"type": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./editor.css"
+}

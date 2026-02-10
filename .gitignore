@@ -1,0 +1,150 @@
+# JW Events Plugin - Git Ignore File
+# This file specifies which files/folders should not be committed to Git
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-settings
+.phpintel/
+.php-cs-fixer.cache
+.phpstan-cache
+
+# Dependency Management
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build & Compilation
+/dist/
+/build/
+.env
+.env.local
+.env.*.local
+
+# Testing
+.phpunit.result.cache
+/coverage/
+*.log
+npm-debug.log
+yarn-error.log
+
+# Documentation Generation
+/docs/generated/
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+.cache/
+temp/
+tmp/
+
+# WordPress Specific
+wp-config.php
+wp-content/plugins/*/debug.log
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backup-*/
+wp-content/cache/
+wp-content/backup-*.php
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/wp-cli.local.yml
+
+# Local Development
+.local
+.local.php
+local-config.php
+config/database.yml
+
+# Mac OS
+.AppleDouble
+.LSOverride
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.~lock.*
+
+# Node/NPM (if using build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.next/
+.nuxt/
+.cache/
+.vuepress/dist/
+.serverless/
+
+# Backup files created by editors
+*.orig
+*.rej
+
+# Misc
+.DS_Store
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+*.dmg
+*.iso
+*.jar
+*.rar
+*.7z
+*.zip
+
+# Keep these files
+!.gitkeep
+!.github/
+
+# WordPress Plugin Distribution
+# Include in releases but not during development
+# /release/
+
+# Environment
+.env
+.env.example
+.env.local
+.env.*.local
+
+# Lock files (usually OK to commit, but optional)
+# composer.lock  # Uncomment if you want to commit lock file
+# package-lock.json  # Uncomment if you want to commit lock file
+
+# VS Code workspace
+.vscode/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+*.code-workspace
